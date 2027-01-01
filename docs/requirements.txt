@@ -8,4 +8,4 @@ mkdocs-material==9.8.2
 mkdocstrings-python==2.0.11
 mkdocstrings==1.0.8
 pymdown-extensions==13.1.2
-ruff==0.17.6
+ruff==0.17.8
